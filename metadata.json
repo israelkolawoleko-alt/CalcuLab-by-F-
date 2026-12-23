@@ -1,0 +1,6 @@
+{
+  "name": "CalcuLab",
+  "description": "A precision scientific calculator with standard and scientific modes and persistent calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
